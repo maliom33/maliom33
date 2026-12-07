@@ -6,11 +6,15 @@
 <h1 align="center">Om Devendra Mali</h1>
 
 <h3 align="center">
-  Final-Year B.Tech CSE Student | Java Backend Developer | Full Stack Developer
+  Java Backend Developer | Full Stack Developer
 </h3>
 
 <p align="center">
-  Building practical software solutions with Java, Spring Boot, REST APIs, and databases.
+  Final-Year B.Tech Computer Science and Engineering Student
+</p>
+
+<p align="center">
+  Java • Spring Boot • REST APIs • React.js • Python • SQL
 </p>
 
 <p align="center">
@@ -31,13 +35,13 @@
 
 I am **Om Devendra Mali**, a final-year Computer Science and Engineering student at **Maharashtra Institute of Technology, Chhatrapati Sambhajinagar**. I have successfully completed my 7th semester and am currently pursuing my 8th semester.
 
-My primary interest is **Java Backend Development**, particularly building RESTful APIs, developing database-driven applications, and creating maintainable software solutions using Java and Spring Boot.
+My primary career interest is **Java Backend Development**, with a focus on building RESTful APIs, developing database-driven applications, implementing business logic, and designing maintainable software solutions using Java and Spring Boot.
 
-Through internships and academic projects, I have gained practical exposure to backend development, frontend technologies, database management, and full-stack application development.
+I also have an interest in Full Stack Development and experience working with frontend technologies, databases, and backend frameworks.
 
-I enjoy solving technical problems, learning new technologies, and developing applications that address real-world requirements.
+Through internships and academic projects, I have gained practical exposure to software development, application integration, database management, and real-world problem-solving.
 
-I am currently looking for **paid internships and entry-level software development opportunities** where I can apply my technical knowledge, contribute to real-world projects, and grow as a software developer.
+I am continuously improving my technical skills and looking for opportunities to contribute to software development teams while growing as a professional engineer.
 
 ---
 
@@ -45,12 +49,14 @@ I am currently looking for **paid internships and entry-level software developme
 
 - Final-year B.Tech Computer Science and Engineering student
 - Successfully completed 7th semester; currently pursuing 8th semester
-- Focused on Java Backend and Full Stack Development
-- Hands-on experience with Java, Spring Boot, REST APIs, SQL, and React.js
+- Primary focus: Java Backend Development
+- Secondary focus: Full Stack Development
+- Experience with Java, Spring Boot, REST APIs, JDBC, and SQL
+- Familiar with React.js, Python, PHP, and database technologies
 - Completed Full Stack Developer internships at VIP Infotech and SparkIIT EdTech
-- Developed academic and industry-oriented software applications
-- Interested in backend engineering, database design, and problem-solving
-- Currently strengthening Java, Spring Boot, Data Structures and Algorithms, and System Design
+- Developed academic and industry-oriented software projects
+- Interested in backend engineering, database design, and software architecture
+- Currently strengthening Java, Spring Boot, DSA, and System Design
 - Actively seeking paid internships and entry-level software development opportunities
 
 ---
@@ -107,7 +113,7 @@ I am currently looking for **paid internships and entry-level software developme
   <img src="https://img.shields.io/badge/Oracle_Cloud-F80000?style=for-the-badge&logo=oracle&logoColor=white" alt="Oracle Cloud">
 </p>
 
-### Mobile and Other Technologies
+### Mobile and AI Technologies
 
 <p>
   <img src="https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white" alt="Flutter">
@@ -336,13 +342,16 @@ A web-based symposium management application designed to support research paper 
 
 I am actively looking for opportunities to begin and grow my professional software development career.
 
-**Interested Roles**
+**Primary Roles**
 
 - Java Backend Developer
+- Java Developer
 - Java Full Stack Developer
-- Software Developer
-- Backend Developer Intern
-- Full Stack Developer Intern
+
+**Additional Opportunities**
+
+- Python Developer Intern
+- Software Developer Intern
 - Graduate Engineer Trainee
 
 **Opportunity Preferences**
@@ -357,7 +366,7 @@ I am actively looking for opportunities to begin and grow my professional softwa
 
 <p align="center">
   <a href="https://github.com/maliom33">
-    <img src="https://img.shields.io/badge/View_My_GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="View GitHub Profile">
+    <img src="https://img.shields.io/badge/Explore_My_Repositories-181717?style=for-the-badge&logo=github&logoColor=white" alt="Explore GitHub Repositories">
   </a>
   <img src="https://img.shields.io/github/followers/maliom33?style=for-the-badge&logo=github&label=Followers" alt="GitHub Followers">
   <img src="https://img.shields.io/github/stars/maliom33?style=for-the-badge&logo=github&label=Stars" alt="GitHub Stars">
