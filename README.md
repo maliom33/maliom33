@@ -6,126 +6,129 @@
 <h1 align="center">Om Devendra Mali</h1>
 
 <h3 align="center">
-  Java Backend Developer | Full Stack Developer | Software Engineer
+  Final-Year B.Tech CSE Student | Java Backend Developer | Full Stack Developer
 </h3>
 
 <p align="center">
-  Building reliable backend systems, REST APIs, and scalable full-stack applications.
+  Building practical software solutions with Java, Spring Boot, REST APIs, and databases.
 </p>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/om-mali-78aa9627b">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
   </a>
   <a href="mailto:maliom450@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Contact-EA4335?style=flat-square&logo=gmail&logoColor=white">
+    <img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email">
   </a>
   <a href="https://github.com/maliom33">
-    <img src="https://img.shields.io/badge/GitHub-Profile-181717?style=flat-square&logo=github&logoColor=white">
+    <img src="https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
   </a>
 </p>
 
 ---
 
-# Professional Introduction
+## Professional Introduction
 
-I am **Om Devendra Mali**, a Computer Science and Engineering graduate-in-progress at **MIT, Chhatrapati Sambhajinagar**, with hands-on experience in backend development, database-driven applications, and full-stack software engineering.
+I am **Om Devendra Mali**, a final-year Computer Science and Engineering student at **Maharashtra Institute of Technology, Chhatrapati Sambhajinagar**. I have successfully completed my 7th semester and am currently pursuing my 8th semester.
 
-My primary technical interest is Java Backend Development, particularly building RESTful APIs, designing database-driven applications, and developing maintainable software architectures using Java and Spring Boot.
+My primary interest is **Java Backend Development**, particularly building RESTful APIs, developing database-driven applications, and creating maintainable software solutions using Java and Spring Boot.
 
-I have practical development experience through internships and academic projects, working with backend technologies, frontend frameworks, relational databases, and application integration.
+Through internships and academic projects, I have gained practical exposure to backend development, frontend technologies, database management, and full-stack application development.
 
-I believe in writing clean code, understanding problems deeply, and continuously improving my engineering skills.
+I enjoy solving technical problems, learning new technologies, and developing applications that address real-world requirements.
+
+I am currently looking for **paid internships and entry-level software development opportunities** where I can apply my technical knowledge, contribute to real-world projects, and grow as a software developer.
 
 ---
 
-# About Me
+## About Me
 
-- B.Tech Computer Science and Engineering student, completed 7th semester
+- Final-year B.Tech Computer Science and Engineering student
+- Successfully completed 7th semester; currently pursuing 8th semester
 - Focused on Java Backend and Full Stack Development
 - Hands-on experience with Java, Spring Boot, REST APIs, SQL, and React.js
 - Completed Full Stack Developer internships at VIP Infotech and SparkIIT EdTech
 - Developed academic and industry-oriented software applications
-- Interested in backend engineering, database design, system architecture, and problem-solving
+- Interested in backend engineering, database design, and problem-solving
 - Currently strengthening Java, Spring Boot, Data Structures and Algorithms, and System Design
-- Open to paid internships and entry-level software engineering opportunities
+- Actively seeking paid internships and entry-level software development opportunities
 
 ---
 
-# Technical Skills
+## Technical Skills
 
-## Programming Languages
+### Programming Languages
 
 <p>
-  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white">
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white">
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black">
-  <img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white">
-  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white">
-  <img src="https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white">
-  <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white">
+  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java">
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python">
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript">
+  <img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white" alt="PHP">
+  <img src="https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white" alt="C">
+  <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++">
+  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white" alt="SQL">
 </p>
 
-## Backend Development
+### Backend Development
 
 <p>
-  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white">
-  <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white">
-  <img src="https://img.shields.io/badge/JDBC-007396?style=for-the-badge">
-  <img src="https://img.shields.io/badge/REST_APIs-009688?style=for-the-badge">
-  <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white">
-  <img src="https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white">
-  <img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white">
+  <img src="https://img.shields.io/badge/Core_Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Core Java">
+  <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white" alt="Spring Boot">
+  <img src="https://img.shields.io/badge/JDBC-007396?style=for-the-badge" alt="JDBC">
+  <img src="https://img.shields.io/badge/REST_APIs-009688?style=for-the-badge" alt="REST APIs">
+  <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI">
+  <img src="https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white" alt="Flask">
+  <img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white" alt="PHP">
 </p>
 
-## Frontend Development
+### Frontend Development
 
 <p>
-  <img src="https://img.shields.io/badge/React.js-20232A?style=for-the-badge&logo=react&logoColor=61DAFB">
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white">
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white">
-  <img src="https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white">
-  <img src="https://img.shields.io/badge/Responsive_Design-0A66C2?style=for-the-badge">
+  <img src="https://img.shields.io/badge/React.js-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React">
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5">
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3">
+  <img src="https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white" alt="Bootstrap">
+  <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white" alt="Tailwind CSS">
 </p>
 
-## Databases
+### Databases
 
 <p>
-  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white">
-  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white">
-  <img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white">
+  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL">
+  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL">
+  <img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white" alt="MongoDB">
 </p>
 
-## Cloud and Infrastructure
+### Cloud and Infrastructure
 
 <p>
-  <img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white">
-  <img src="https://img.shields.io/badge/Microsoft_Azure-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white">
-  <img src="https://img.shields.io/badge/Oracle_Cloud-F80000?style=for-the-badge&logo=oracle&logoColor=white">
+  <img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white" alt="AWS">
+  <img src="https://img.shields.io/badge/Microsoft_Azure-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white" alt="Microsoft Azure">
+  <img src="https://img.shields.io/badge/Oracle_Cloud-F80000?style=for-the-badge&logo=oracle&logoColor=white" alt="Oracle Cloud">
 </p>
 
-## Mobile and AI Technologies
+### Mobile and Other Technologies
 
 <p>
-  <img src="https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white">
-  <img src="https://img.shields.io/badge/Machine_Learning-FF6F00?style=for-the-badge">
-  <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white">
-  <img src="https://img.shields.io/badge/Image_Processing-1E88E5?style=for-the-badge">
+  <img src="https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white" alt="Flutter">
+  <img src="https://img.shields.io/badge/Machine_Learning-FF6F00?style=for-the-badge" alt="Machine Learning">
+  <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white" alt="OpenCV">
+  <img src="https://img.shields.io/badge/Image_Processing-1E88E5?style=for-the-badge" alt="Image Processing">
 </p>
 
-## Development Tools
+### Development Tools
 
 <p>
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white">
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white">
-  <img src="https://img.shields.io/badge/Maven-C71A36?style=for-the-badge&logo=apachemaven&logoColor=white">
-  <img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white">
-  <img src="https://img.shields.io/badge/Android_Studio-3DDC84?style=for-the-badge&logo=androidstudio&logoColor=white">
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git">
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
+  <img src="https://img.shields.io/badge/Maven-C71A36?style=for-the-badge&logo=apachemaven&logoColor=white" alt="Maven">
+  <img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" alt="VS Code">
+  <img src="https://img.shields.io/badge/Android_Studio-3DDC84?style=for-the-badge&logo=androidstudio&logoColor=white" alt="Android Studio">
 </p>
 
 ---
 
-# Core Computer Science
+## Core Computer Science Knowledge
 
 - Data Structures and Algorithms
 - Object-Oriented Programming
@@ -133,19 +136,20 @@ I believe in writing clean code, understanding problems deeply, and continuously
 - Operating Systems
 - Computer Networks
 - Software Engineering
-- Database Design
+- Database Design and SQL
 - System Design Fundamentals
 - Problem Solving
 
 ---
 
-# Featured Projects
+## Featured Projects
 
-## 1. Smart E-Logistics Management System
+### 1. Smart E-Logistics Management System
 
-An integrated industrial management platform designed to streamline workforce management, recruitment, manufacturing, warehouse operations, billing, payroll, and logistics workflows.
+An integrated industrial management platform designed to support workforce management, recruitment, warehouse operations, inventory, billing, payroll, and logistics workflows.
 
 **Key Features**
+
 - Workforce and employee management
 - Recruitment workflow and resume screening
 - Warehouse and inventory management
@@ -156,17 +160,18 @@ An integrated industrial management platform designed to streamline workforce ma
 
 **Technology Stack**
 
-React.js | Vite | Django | Python | Flutter | PostgreSQL | MongoDB | Firebase
+`React.js` `Vite` `Django` `Python` `Flutter` `PostgreSQL` `MongoDB` `Firebase`
 
-**Repository:** [E-Logistics Management System](https://github.com/maliom33/SwajitEngineering)
+**Repository:** [Smart E-Logistics Management System](https://github.com/maliom33/SwajitEngineering)
 
 ---
 
-## 2. Clinic Management System – Java Implementation
+### 2. Clinic Management System – Java Implementation
 
-A full-stack clinic management application designed to streamline patient records, doctor information, appointment scheduling, and administrative operations.
+A full-stack clinic management application designed to organize patient records, doctor information, appointment scheduling, and administrative operations.
 
 **Key Features**
+
 - Patient and doctor management
 - Appointment scheduling
 - Administrative workflows
@@ -175,29 +180,30 @@ A full-stack clinic management application designed to streamline patient record
 
 **Technology Stack**
 
-Java | Spring Boot | React.js | MySQL | REST APIs
+`Java` `Spring Boot` `React.js` `MySQL` `REST APIs`
 
-**Repository:** Add the Java implementation repository URL here.
+**Repository:** Java implementation repository link to be added.
 
 ---
 
-## 3. Clinic Management System – PHP Implementation
+### 3. Clinic Management System – PHP Implementation
 
-A database-driven clinic management platform developed to manage patient information, doctors, appointments, pharmacy, laboratory, and administrative workflows.
+A database-driven clinic management application developed to manage patient information, doctors, appointments, pharmacy, laboratory, and administrative workflows.
 
 **Technology Stack**
 
-PHP | MySQL | JavaScript | HTML | CSS | Bootstrap
+`PHP` `MySQL` `JavaScript` `HTML` `CSS` `Bootstrap`
 
-**Repository:** [PHP Clinic Management System](https://github.com/maliom33/clinic-management-system)
+**Repository:** [Clinic Management System – PHP](https://github.com/maliom33/clinic-management-system)
 
 ---
 
-## 4. Page Pulse – Website Analyzer
+### 4. Page Pulse – Website Analyzer
 
 A web-based website analysis application designed to inspect website availability, HTTP responses, response time, and SEO-related metadata.
 
 **Key Features**
+
 - Website URL analysis
 - HTTP status inspection
 - Response-time analysis
@@ -206,19 +212,20 @@ A web-based website analysis application designed to inspect website availabilit
 
 **Technology Stack**
 
-React.js | Vite | Tailwind CSS | Python | Flask | BeautifulSoup
+`React.js` `Vite` `Tailwind CSS` `Python` `Flask` `BeautifulSoup`
 
-**Repository:** [Page Pulse](https://github.com/maliom33/page-pulse-website-analyzer)
+**Repository:** [Page Pulse – Website Analyzer](https://github.com/maliom33/page-pulse-website-analyzer)
 
-**Backend Demo:** https://page-pulse-api-7izn.onrender.com
+**Backend Demo:** [Page Pulse API](https://page-pulse-api-7izn.onrender.com)
 
 ---
 
-## 5. ApniCar – Car Rental Management System
+### 5. ApniCar – Car Rental Management System
 
 A web-based vehicle rental management application designed to simplify customer registration, vehicle booking, rental operations, and administrative management.
 
 **Key Features**
+
 - User registration and authentication
 - Vehicle booking management
 - Customer and rental records
@@ -227,25 +234,64 @@ A web-based vehicle rental management application designed to simplify customer 
 
 **Technology Stack**
 
-PHP | MySQL | JavaScript | HTML | CSS | Bootstrap
+`PHP` `MySQL` `JavaScript` `HTML` `CSS` `Bootstrap`
 
 **Repository:** [ApniCar](https://github.com/maliom33/ApniCar)
 
 ---
 
-# Professional Experience
+### 6. Research Symposium Management System
 
-## Full Stack Web Developer Intern – SparkIIT EdTech
+A web-based symposium management application designed to support research paper submissions, participant registration, and review workflows.
 
-April 2026 – May 2026 | Remote
+**Key Features**
+
+- Research paper submission workflow
+- Participant registration
+- Reviewer and administrator roles
+- Paper review management
+- Database-backed application workflows
+
+**Project:** Developed for MIT-CSN Research Symposium.
+
+---
+
+## Education
+
+### Bachelor of Technology – Computer Science and Engineering
+
+**Maharashtra Institute of Technology, Chhatrapati Sambhajinagar**
+
+- Currently pursuing 8th Semester
+- Successfully completed 7th Semester
+- CGPA: 8.77/10
+
+### Diploma – Information Technology
+
+**Government Polytechnic, Jalgaon**
+
+- 2021 – 2024
+- Percentage: 84.64%
+
+### Secondary School Certificate
+
+- Percentage: 78.52%
+
+---
+
+## Professional Experience
+
+### Full Stack Web Developer Intern – SparkIIT EdTech
+
+**April 2026 – May 2026 | Remote**
 
 - Completed a 30-day internship focused on full-stack web development.
 - Worked with frontend interfaces, backend logic, REST APIs, and database integration.
 - Practiced debugging, application testing, and software development workflows.
 
-## Full Stack Developer Intern – VIP Infotech
+### Full Stack Developer Intern – VIP Infotech
 
-May 2023 – July 2023 | Jalgaon, Maharashtra
+**May 2023 – July 2023 | Jalgaon, Maharashtra**
 
 - Developed dynamic web applications using PHP, MySQL, JavaScript, HTML, and CSS.
 - Implemented database operations and CRUD functionality.
@@ -254,7 +300,7 @@ May 2023 – July 2023 | Jalgaon, Maharashtra
 
 ---
 
-# Certifications
+## Certifications
 
 - Oracle Cloud Infrastructure Certified Foundations Associate – Oracle University
 - Microsoft Azure Fundamentals – Simplilearn SkillUP
@@ -264,9 +310,9 @@ May 2023 – July 2023 | Jalgaon, Maharashtra
 
 ---
 
-# Achievements
+## Achievements and Activities
 
-- Developed an industry-sponsored E-Logistics Management System.
+- Worked on an industry-sponsored E-Logistics Management System.
 - Completed two Full Stack Developer internships.
 - Developed the Research Symposium Management System for MIT-CSN.
 - Participated in DIPEX 2026 Project Exhibition.
@@ -274,7 +320,7 @@ May 2023 – July 2023 | Jalgaon, Maharashtra
 
 ---
 
-# Currently Learning
+## Currently Learning
 
 - Advanced Java and Spring Boot
 - Data Structures and Algorithms
@@ -286,34 +332,52 @@ May 2023 – July 2023 | Jalgaon, Maharashtra
 
 ---
 
-# GitHub Statistics
+## Career Opportunities
 
-<p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=maliom33&show_icons=true&theme=tokyonight&hide_border=true">
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=maliom33&layout=compact&theme=tokyonight&hide_border=true">
-</p>
+I am actively looking for opportunities to begin and grow my professional software development career.
+
+**Interested Roles**
+
+- Java Backend Developer
+- Java Full Stack Developer
+- Software Developer
+- Backend Developer Intern
+- Full Stack Developer Intern
+- Graduate Engineer Trainee
+
+**Opportunity Preferences**
+
+- Paid internships
+- Entry-level full-time positions
+- Remote and on-site opportunities
 
 ---
 
-# Contribution Activity
+## GitHub Overview
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=maliom33&theme=tokyo-night&hide_border=true" width="100%">
+  <a href="https://github.com/maliom33">
+    <img src="https://img.shields.io/badge/View_My_GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="View GitHub Profile">
+  </a>
+  <img src="https://img.shields.io/github/followers/maliom33?style=for-the-badge&logo=github&label=Followers" alt="GitHub Followers">
+  <img src="https://img.shields.io/github/stars/maliom33?style=for-the-badge&logo=github&label=Stars" alt="GitHub Stars">
 </p>
+
+Explore my GitHub profile for repositories, source code, project documentation, and development activity.
 
 ---
 
-# Connect With Me
+## Connect With Me
 
 <p align="center">
   <a href="mailto:maliom450@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white">
+    <img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email">
   </a>
   <a href="https://www.linkedin.com/in/om-mali-78aa9627b">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
   </a>
   <a href="https://github.com/maliom33">
-    <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white">
+    <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
   </a>
 </p>
 
